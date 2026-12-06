@@ -1,3 +1,31 @@
+# English Island (작은 탐험가의 영어섬)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
+> **Offline-first, zero-backend 50-day English vocabulary and reading web application for elementary learners.**  
+> Runs 100% locally in a standard browser (`Chrome` / `Edge`) with no server, database, accounts, or external API dependencies—preserving student privacy while working completely offline.
+
+### Highlights (English Overview)
+- **50-Day Structured Curriculum (600 Words):** 5 themed exploration regions (School, Home, Town, Nature, Imagination) with 12 daily words and practical sentences aligned with the Australian Curriculum (ACARA v9).
+- **Daily 4-Panel Illustrated Comics & Voice Synthesis:** Single-panel focus viewer with native pronunciation powered by the browser's Web Speech API (`en-AU` preferred).
+- **Interactive Assessments & Mini-Games:** Auto-advance vocabulary quiz with spaced retry queue, Sentence Train, Treasure Hunt, and Audio Delivery.
+- **Zero-Backend Multi-Profile Storage:** Independent learner profiles, stars, and completion badges persisted locally via `localStorage` and `IndexedDB`.
+- **Zero-Scroll Responsive UI & Automated Tests:** Verified 0px overflow across 9 learning screens (1440×900) and responsive viewports, backed by Node.js unit, integrity, persistence, and browser E2E tests.
+
+### Quick Start
+1. Clone the repository and open `index.html` directly in Chrome or Edge (works even over `file:///`).
+2. Run automated checks with Node.js (see the Korean guide below for the full test list):
+   ```bash
+   node tests/core.test.cjs
+   node tests/content.test.cjs
+   node tests/reset.test.cjs
+   ```
+
+### License
+This project is licensed under the [MIT License](./LICENSE).
+
+---
+
 # 작은 탐험가의 영어섬 (English Island)
 
 초등 학습자를 위한 오프라인 완결형 50일 영어 어휘 및 독해 학습 웹 애플리케이션입니다.  
